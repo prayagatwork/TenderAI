@@ -1,0 +1,1834 @@
+<head>
+	<base target="_self">
+	<title>eProcurement System Government of India</title>
+</head>
+<!-- BEGIN: HEADER -->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+<title>eProcurement System</title>
+<script type="text/javascript">djConfig = {"baseRelativePath":"/eprocure/app?service=asset&path=%2Fgep%2F","preventBackButtonFix":false,"parseWidgets":false,"locale":"en-us"} </script>
+
+<script type="text/javascript" src="/eprocure/app?service=asset&path=%2Fgep%2Fgep.js"></script><script type="text/javascript" src="/eprocure/app?service=asset&path=%2Fgep%2Fgep2.js"></script>
+<script type="text/javascript">
+dojo.registerModulePath("tapestry", "/eprocure/app?service=asset&path=%2Ftapestry%2F");
+</script>
+<script type="text/javascript" src="/eprocure/app?service=asset&path=%2Ftapestry%2Fcore.js"></script>
+<script type="text/javascript">
+dojo.require("tapestry.namespace");
+tapestry.requestEncoding='UTF-8';
+</script>
+<link rel="stylesheet" type="text/css" href="/eprocure/css/nicgep_web_style.css" />
+</head>
+<head>
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="no-cache">
+<meta http-equiv="Expires" content="-1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<noscript>
+	<meta http-equiv="Refresh" content="2;url=https://eprocure.gov.in/eprocure/app?page=ErrorNotice&amp;service=page" id="Any"></meta> 
+</noscript>
+<link href="includes/dialog/dialog_box.css" rel="stylesheet" type="text/css">
+<link rel="shortcut icon" href="images/nation.ico" ></link>
+<link href="includes/dialog/nicgep_color_theme.css" rel="stylesheet" type="text/css">
+
+
+
+<!-- Javascript -->
+<script language="JavaScript" type="text/JavaScript" src="includes/evaluator.js"></script>
+<script language="javascript" src="includes/MessageDigest.js" ></script>
+<script language="JavaScript" type="text/JavaScript" src="includes/dialog/dialog_box.js"></script>
+<!-- End -->
+<script language="JavaScript" type="text/JavaScript">
+<!--
+	function MM_swapImgRestore() { //v3.0
+	  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+	}
+	
+	function MM_preloadImages() { //v3.0
+	  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+	    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+	    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+	}
+	
+	function MM_findObj(n, d) { //v4.01
+	  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+	    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+	  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+	  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+	  if(!x && d.getElementById) x=d.getElementById(n); return x;
+	}
+	
+	function MM_swapImage() { //v3.0
+	  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+	   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+	}
+//-->
+</script>
+
+</head>
+
+
+<body onLoad="MM_preloadImages('images/homeb.png','images/contactb.png','images/sitemapb.png')" onunload="" onpageshow="if (event.persisted) noBack();" ondragstart="return false;" id="Body">
+
+	
+	<script type="text/javascript">
+
+	if(navigator.appName == 'Microsoft Internet Explorer')
+	{
+	document.onkeydown = fnCheckKeysMIE;
+	}
+	else if(navigator.appName == 'Netscape')
+	{
+	document.onkeydown = fnCheckKeysNMF;
+	}
+	
+	function fnCheckKeysNMF(event)
+	{
+	
+	var e=event? event : window.event;
+	var event_element=e.target? e.target : e.srcElement;
+	
+	if (event.ctrlKey && (event.keyCode==78 || event.keyCode==84 || event.which==78 || event.which==84))
+	{
+	return false;
+	}
+	
+	if (event.altKey && (event.keyCode==37 || event.which==37))
+	{
+	return false;
+	}
+	
+	if (event.keyCode==8 && (event_element.tagName != 'INPUT' && event_element.tagName != 'TEXTAREA'))
+	{
+	return false;
+	}
+	
+	}
+	
+	function fnCheckKeysMIE()
+	{
+	
+	var e=event? event : window.event;
+	var event_element=e.target? e.target : e.srcElement;
+	
+	if (event.ctrlKey && (event.keyCode==78 || event.keyCode==84 || event.which==78 || event.which==84))
+	{
+	return false;
+	}
+	
+	if (event.altKey && (event.keyCode==37 || event.which==37))
+	{
+	return false;
+	}
+	
+	if (event.keyCode==8 && (event_element.tagName != 'INPUT' && event_element.tagName != 'TEXTAREA'))
+	{
+	return false;
+	}
+	
+	}
+
+	window.history.forward();
+	function noBack(){ window.history.forward(); }
+	
+	</script>
+		
+	<div id="content">
+		<table width="1004" height="100%" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+			<tr>
+				<td valign="top" height="40">
+					<table width="1000" border="0" align="center" cellspacing="0" cellpadding="0">
+    <tr> 
+    <td>
+		<table width="100%" height="22" border="0" cellpadding="0" cellspacing="0" id="Menu">
+		 <td width="210" height="22" align="right" class="date topBannerGradient"><a id="link1" name="link1" class="Menu" href="/eprocure/app?page=WebScreenReaderAccess&amp;service=page">Screen Reader Access</a>
+				
+		  </td>
+		</table>
+		</td>
+		</tr>
+   <tr> 
+    <td width="1005"><img border="0" width="1005" alt="Logo" src="images/topban.png" usemap="#Map" height="83" id="Any_0"></img></td>
+  </tr>		
+  <tr>
+    <td height="1" class="topBannerLine"></td>
+  </tr>
+
+  <tr> 
+    <td>
+		<table width="100%" height="22" border="0" cellpadding="0" cellspacing="0" id="Menu">
+        <tr> 
+          <td width="210" height="22" align="center" class="date primaryBg">
+				02-Jul-2026 
+		  </td>
+          <td align="center" class="secondaryBg">
+	           <span id="If">
+					<span id="For">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Search" class="Menu" href="/eprocure/app?page=FrontEndAdvancedSearch&amp;service=page" target="_self">Search</a>
+						</span>
+						<span class="divider1" id="Insert_2">|</span>
+					</span><span id="For_0">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Active Tenders" class="Menu" href="/eprocure/app?page=FrontEndLatestActiveTenders&amp;service=page" target="_self">Active Tenders</a>
+						</span>
+						<span class="divider1" id="Insert_2_0">|</span>
+					</span><span id="For_1">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Tenders by Closing Date" class="Menu" href="/eprocure/app?page=FrontEndListTendersbyDate&amp;service=page" target="_self">Tenders by Closing Date</a>
+						</span>
+						<span class="divider1" id="Insert_2_1">|</span>
+					</span><span id="For_2">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Corrigendum" class="Menu" href="/eprocure/app?page=FrontEndLatestActiveCorrigendums&amp;service=page" target="_self">Corrigendum</a>
+						</span>
+						<span class="divider1" id="Insert_2_2">|</span>
+					</span><span id="For_3">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Results of Tenders" class="Menu" href="/eprocure/app?page=ResultOfTenders&amp;service=page" target="_self">Bid Awards</a>
+						</span>
+						<span class="divider1" id="Insert_2_3">|</span>
+					</span><span id="For_4">
+						<span id="If_0_4">
+				            <a id="link1" name="link1" title="CPPP Home" class="Menu" href="http://eprocure.gov.in/cppp/" target="_self">CPPP Home</a>
+		             	 </span>
+		             	 
+						
+					</span>
+	          </span>
+	          
+          </td>
+          <td width="215" valign="middle" class="primaryBg">
+			<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+              <tr> 
+                <td width="28%"><div align="center"><a id="homeLink" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image4','','images/homeb.png',1)" page="Home" href="/eprocure/app?service=restart"><img src="images/homea.png" alt="Home" name="Image4" width="47" height="18" border="0"></a></div></td>
+                <td width="40%"><div align="center"><a id="PageLink_6" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','images/contactb.png',1)" href="/eprocure/app?page=FrontEndContactUs&amp;service=page"><img src="images/contacta.png" alt="Contact Us" name="Image5" width="78" height="18" border="0"></a></div></td>
+                <td width="32%"><div align="center"><a id="PageLink_7" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','images/sitemapb.png',1)" href="/eprocure/app?page=SiteMap&amp;service=page"><img src="images/sitemapa.png" alt="Sitemap" name="Image6" width="63" height="18" border="0"></a></div></td>                 
+              </tr>
+            </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+	<td>
+		<table width="100%" cellspacing="0" cellpadding="0">
+	<tr>
+		<td class="notice" width="20" align="right"><img src="images/notice.png" width="15" height="16" alt="Notices" /> </td>
+		<td class="notice_strip">
+			<marquee align="left" id="gepNotice" onMouseover="this.stop();" onMouseout="this.start();" scrolldelay="200">
+				
+				<span>
+					eProcurement System Government of India
+				</span>
+			</marquee>
+		</td>
+	</tr>
+</table>
+	</td>
+  </tr>
+</table>
+<map name="Map">
+  <a id="PageLink_8" shape="circle" coords="43,43,37" href="/eprocure/app?page=Home&amp;service=page"></a>
+</map>
+
+				</td>
+			</tr>
+			<tr>
+				<td valign="top">
+					<table width="100%" height="100%" cellspacing="0" cellpadding="0" border="0">
+						<tr>
+
+							<td width="214" class="navigation"><script language="javascript">
+
+	// Script to view document in popup
+	function popup(mylink, windowname)
+	{
+		if (! window.focus)return true;
+		var href;
+		if (typeof(mylink) == 'string')
+	 		href=mylink;
+		else
+			href=mylink.href;
+			window.open(href, "Popup", 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');
+			return false;   
+	}
+
+</script>
+
+<table width="100%" height="100%" cellspacing="0" cellpadding="0" class="left_nav">	
+	
+	<tr> 
+         <td height="10"></td>
+     </tr>
+     	
+	<tr>
+		<td valign="top">
+			<table width="214" border="0" cellspacing="0" cellpadding="0">
+				<span id="If_2">
+					<tr id="For_6">
+						<span id="If_0_5">
+							<span id="If_3">
+			             		<tr> 
+					             	<td height="37" background="images/textbg.png" align="center"><a id="GenericLink" rel="noopener noreferrer" title="MIS Reports" class="link1" href="https://gepnicreports.gov.in/eprocreports/eproc/" target="_blank">MIS Reports</a></td>
+					             </tr>
+			             	 </span>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_7">
+						<span id="If_0_6">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink" title="Tenders by Location" class="link1" href="/eprocure/app?page=FrontEndTendersByLocation&amp;service=page" target="_self">Tenders by Location</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_8">
+						<span id="If_0_7">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_0" title="Tenders by Organisation" class="link1" href="/eprocure/app?page=FrontEndTendersByOrganisation&amp;service=page" target="_self">Tenders by Organisation</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_9">
+						<span id="If_0_8">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_1" title="Tenders by Classification" class="link1" href="/eprocure/app?page=FrontEndTendersByClassification&amp;service=page" target="_self">Tenders by Classification</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_10">
+						<span id="If_0_9">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_2" title="Tenders in Archive" class="link1" href="/eprocure/app?page=FrontEndTendersInArchive&amp;service=page" target="_self">Tenders in Archive</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_11">
+						<span id="If_0_10">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_3" title="Tenders Status" class="link1" href="/eprocure/app?page=WebTenderStatusLists&amp;service=page" target="_self">Tenders Status</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_12">
+						<span id="If_0_11">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_4" title="Cancelled Tenders" class="link1" href="/eprocure/app?page=WebCancelledTenderLists&amp;service=page" target="_self">Cancelled/Retendered</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_13">
+						<span id="If_0_12">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_5" title="Downloads" class="link1" href="/eprocure/app?page=StandardBiddingDocuments&amp;service=page" target="_self">Downloads</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_14">
+						<span id="If_0_13">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_9" title="D" class="link1" href="/eprocure/app?page=FrontEndDebarmentList&amp;service=page" target="_self">Debarment List</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_15">
+						<span id="If_0_14">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_10" title="Announcements" class="link1" href="/eprocure/app?page=WebAnnouncements&amp;service=page" target="_self">Announcements</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_16">
+						<span id="If_0_15">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_11" title="Recognitions" class="link1" href="/eprocure/app?page=WebAwards&amp;service=page" target="_self">Recognitions</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_17">
+						<span id="If_0_16">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_12" title="Site compatibility" class="link1" href="/eprocure/app?page=SiteComp&amp;service=page" target="_self">Site compatibility</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_18">
+						
+					</tr><tr id="For_19">
+						
+					</tr><tr id="For_20">
+						
+					</tr><tr id="For_21">
+						
+					</tr><tr id="For_22">
+						
+					</tr>
+					
+					<tr> 
+		                <td height="10"></td>
+		             </tr>
+				</span>
+				
+				<span id="If_15">
+					<tr> 
+	               		<td height="30" align="center">
+							<table width="160" height="114" border="0" align="center" cellpadding="0" cellspacing="0">
+								<tr id="For_24"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0" rel="noopener noreferrer" title="DashBoard" href="https://eprocure.gov.in/eprocdashboard?siteCode=EPROCURE" target="_blank"><img border="0" width="160" src="images/dashboard.png" height="34" id="Any_1"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_25"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_0" rel="noopener noreferrer" title="link" href="https://gepnic.gov.in" target="_blank"><img border="0" width="160" src="images/Gepnic Logo.png" height="34" id="Any_2"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_26"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_1" rel="noopener noreferrer" title="National Portal of India - External Link that open in a new window" href="http://india.gov.in" target="_blank"><img border="0" width="160" src="images/indiagovin.png" height="34" id="Any_3"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_27"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_2" rel="noopener noreferrer" title="CPPP on eProcurement - External link that opens in a new window" href="http://eprocure.gov.in/cppp" target="_blank"><img border="0" width="160" src="images/cppp-img.png" height="34" id="Any_4"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_28"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_3" rel="noopener noreferrer" title="Government e-Marketing of India - External link that opens in a new window" href="https://gem.gov.in" target="_blank"><img border="0" width="160" src="images/gem.png" height="34" id="Any_5"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr>
+							</table>
+				 		</td>
+	             	</tr>					
+				</span>	
+				
+				<tr> 
+					<td height="30" align="center">&nbsp;</td>
+			  	</tr>							
+			  	
+			</table>
+		</td>
+	</tr>
+	
+</table></td>
+							<td class="page_content" valign="top">
+							<!-- Page content starts here -->
+								
+
+	<script language="javascript">
+
+
+		/**
+		* This method invokes the print dialog
+		*/
+		function callPrint(){
+			window.print();
+		}
+		// Script to view document in popup
+     function popUp(obElm, sFeature){
+	var sLink;
+
+	if(typeof(obElm) == 'string'){
+		sLink = obElm;
+	}
+	else{
+		sLink = obElm.href;
+		
+		var obWin = window.open(sLink, "ChildPopup", sFeature);
+		
+		obWin.focus();
+		
+		if(!obWin.opener) obWin.opener = _self;
+		
+		return false;
+	}
+
+}
+		function popup(mylink, windowname)
+			{
+				if (! window.focus)return true;
+				var href;
+			if (typeof(mylink) == 'string')
+   				href=mylink;
+			else
+  				 href=mylink.href;
+				window.open(href, "Popup", 'location=no, scrollbars=yes, toolbar=no, width=800, height=400, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');
+					return false;   
+			}
+
+	</script>
+	<!-- Page Content-->
+		<table width="100%" height="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+			   <tr>
+					<td align="right" class="td_space"><a id="DirectLink" onClick="return popup(this,'window');" title="View More Details" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=SLE0ixmmUzoHkH%2BhR7CQqIeSJge%2FMOuBR%2BaAsI38I%2Bs4%3D"><img src="images/print.png" align="absmiddle" border="0"> View More Details</a></td>
+			  </tr> 
+			  <tr>					
+					<td align="left" class="page_header"> <img src="images/bullet1.png" width="16" height="18" align="absmiddle"> Tender Details</td>	
+			  </tr>
+			  <tr>
+					<td>&nbsp;</td>
+			  </tr>
+			  <tr> 
+				<td valign="top" class="page_content">
+					<!-- interface_elements -->
+					<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+						<form method="post" action="/eprocure/app" id="DisplayTenderDetails">
+<div style="display:none;" id="DisplayTenderDetailshidden"><input type="hidden" name="formids" value="tokenSecret,If_17,If_0_23,If_19,If_21,If_23,iterRows_0,If_25,iterRows_4,If_27,If_29,If_31,If_33,If_35,If_37,If_39,If_41,If_43,If_45,If_47,If_49,If_51,If_53,If_55,If_57,If_59,If_61,If_63,If_65,If_67,If_69,If_71,If_73,If_75,If_77,If_79,iterRows_13,If_81,If_83,If_85,If_87,If_89,If_91,If_93,If_95,If_97,If_99,If_101,If_103,If_105,If_107,If_109,If_111,If_113,If_115,If_117,If_119,If_121,If_123,If_125,If_127,If_129,If_131,If_133,If_135,If_137,If_139,iterRows_21,If_141,If_143,If_145" />
+<input type="hidden" name="seedids" value="ZH4sIAAAAAAAAAF1QQU7DMBBMD/xkjz7EaUnh2CiAKhWEIIJjFNINtXDXlm2Q0jf1a/yBTRyqqhd71rM7O+Pjb3J1SJLZ26wSHt2PahFSYZvP4WrN3hpCCiOm0ChCx9ij98rQgCwf7/hRGLcdqTWxSgC5FK871JpfVtRDLgqz7WNrZWzRUBTSir4ks+sOZC7ujYM5S3R1Clkm7rRHkLeTZC1h8Q8zuBY7s8cNj7PKM7sdYJ2fF8u47smEmOlE3ERig114RPrm6gHZjmov5EDOzxk2tRAvSJxzClMqh22YpkrlrW76amwokf9Ke0j/AAlnd0BfAQAA" />
+<input type="hidden" name="component" value="DisplayTenderDetails" />
+<input type="hidden" name="page" value="FrontEndTenderDetails" />
+<input type="hidden" name="service" value="direct" />
+<input type="hidden" name="session" value="T" />
+<input type="hidden" name="submitmode" value="" />
+<input type="hidden" name="submitname" value="" />
+<input type="hidden" name="tokenSecret" id="tokenSecret" value="Sei+Y5yjXJlarMIG087W2eyM/b2W6LhW/tl01VHZAWYrkiYHvzDrgUfmgLCN/CPrO" />
+<input type="hidden" name="If_17" value="F" />
+<input type="hidden" name="If_0_23" value="T" />
+<input type="hidden" name="If_19" value="F" />
+<input type="hidden" name="If_21" value="T" />
+<input type="hidden" name="If_23" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFvzloG1uIhBOT2/TC8vM1kvPbVALzWvJLOkUs85Pzc3Py+4pCgzL90ns7ik5epmlr9HjdcyMTD5MDBlppQwCPhkJZYl6uck5qXr++TnpVv7MHAXg9WHJeaUppYwCCEpgBhkXVEAtI4PJKwHEtYD6+t+MuFMv/J9JgZGLwbWMpDeiiIGAYQiv9LcpNSitjVTZbmnPOhmYmCoKGCAAMYSBmY3lyAAyZTIzscAAAA=" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFvzloG1uIhBOT2/TC8vM1kvPbVALzWvJLOkUs85Pzc3Py+4pCgzL90ns7ik5epmlr9HjdcyMTD5MDBlppQwCPhkJZYl6uck5qXr++TnpVv7MHAXg9WHJeaUppYwCCEpgBhkXVEAtI4PJKwHEtYD6+t+MuFMv/J9JgZGLwbWMpDeiiIGAYQiv9LcpNSitjVTZbmnPOhmYmCoKGCAAKYSBj6nxLxsBffSxKLEvJLUVACwwIel0gAAAA==" />
+<input type="hidden" name="If_25" value="T" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAHVRu07DQBDcRISnFEVIlEgnQQc6fwBVhIMAmRCciH5jb5wDc2fuzlbSUNKkgAK+gSb8Cf9ACkr4B2wHKWnYbmdnNTO70x+oGQ0Hkcq4FAGPKOGWZEiak7TCjnkHg1uyLlkUsfGEsRv7p99v7/6sCqserIUqcMkEFra9G8zQiVFGTtdqIaMjD9bzsYd9iu/hASpzem+c0F9bFaGFxtKip8q1zaQUXWLWF0ghV6KjxELYPuuxgdKso1UmjFCSqQG7QCHzFCgDYl3SmQjIMLTMJyPCIhfGrKkJC8z13UvWMhbtnHN87butQ9bMMBTMDrVKo1xnhSfhID9UvfDKC6+89Dr5ev542vusQuUcahnGKY00NBakdnrXJ/04fd3deplNqgCjBOZVsbBzQuR0NF2lGDs9Cob5BzD+D/8FTt4ar6sBAAA=" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAE2QTU7DMBCFTcX/AiEk9l6wAzkHYFWRIBYG0rRiP9iTdMCygz2N6IbrsIE7cQC4A0mLRFejefOePr35+BE7KYrzJnTKk1ENtorRW4wKPRMvVQnmGTlHBnJJU+KDs5vv98/qayR2tdizweSYDIsT/QQdZA58k005km8utdjvzxoe0b2IN7G1ts+WLf6tI7IsjjeCOqxih+0KuuE8+lcG3Ep9bVnY4m4i6xBlGUNHiYKXoZa3QL5vAd6gnGLsyGCSwLLCRHboBU6OI8Kg5VV+L4vEwGvP1UOVFxdy3IElyfMYFk3P2Vatrft5eo2YlREnC3DZDM28fxo4FuIXz4hefEkBAAA=" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAE1PO24CMRAdEP8CRZEQLQUdkvcAlECUwsVCuICxh8VgbOOdrLIN10kT7sQBkjvEWSJBNZr30Xvv6weaeYBJ5gpmtWQZekZoFQaGljSVLBXygDRHEtrkXOfUHb9+f15W1zq0OLSVk3PMJcEz34tCJEbYLHmjoG025dCJNBcbNCc4Q+0mX5ce/9+6VgRPD0buKlvPV6EPyv4d+Yur0A9PMEyDK7TC0cKa2O0YS49mzpeRajCvtvEOXhCTNODyXZhkjXIXdwpDAL/8Hfs6/AAAAA==" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAE1PTU4CMRj9JKjgwhATVm5m4Y6kcwC2o3FRkkG5wGf7MRSatrYfE2bDddjonTgA3sFxNJHVy/vLy/v4gssUYVL5WjijREVBMDlNUZBjw40oUW2IC2I0NkmTePjwfDp8vhx7cCXhWntVUFIMd3KNNeYWXZW/cjSumkoYtLbEN7LvsIeL3/iiCfRHe0YzjM6K0ne1m9CNniVv/5WfuU7dBYb7MvraaMqSQudIZ8qHJvPL7HFWtHZfBL1scfxElJeR5lu0+YLUqv2KlgG+ATUk9/QAAQAA" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAE1POwrCQBAdg/9CRLC3sBM2B7ASghjYImousG7GuLps1mQUbbyOjd7JA+gdjFEw1bx5Hx7v9oJalsIoTo7MKMlitIzQRJgyNKTozAIhd0geklA64yqj1nD2vN4XDwfqHBpRIj3MJEGPb8VRuFqY2F1Sqkw85tDMZS5WqPdwgcrXHp4t/l5HRQTdUpAnRaxti9KSs/NnPnUFe7IEzYkxeBr4fo6rzEbr/PaniG6Q4vwgtBui3OTDhCaAN50U2w3tAAAA" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAFvzloG1uIhBOz2/TC8vM1kvPbVAryQ1LyW1SC81rySzpFIvIDE5O7XEJbUkMTOn2CezuIRTxePN8rVBD5gY2HwY2FPyk11Si5NLGIR8shLLEvVzEvPS9YNLijLz0q19GDiA0j6JSak5hQx1DIwQ5SGVBalQLlNmSgmDAJJGn3ywNq4CsKVIKvkQIiDrwKIVBSUMPE7uTgoBRflp+UW5iUA+i15BShqQFnVLTdUPKEoNLE3M0Q9JTc4Aei4xp4SBAQCIZRP78QAAAA==" />
+<input type="hidden" name="iterRows_4" value="VZH4sIAAAAAAAAAE1Qu07DQBDcWITwkKKIHukk6ECXD6AKOAghhwQH0V/sjXNg7szdxnKalDQpoIBvoAl/wj+QghL+AdtBSrbanZ3VzOz8F6rWwFGkU65kwCNMOKEK0XBUJGnCeyK4R3KRhIytJy1tH178vH/4Cwc2PaiFOnDRBgR73p1IRTMWKmr2yUgVnXiwla89McD4EaZQWdJvJgn+j44MCRprh54uz3aSUnSNWV8hhVyJZglBeNq9ZkNtWM/oVFqpFdND1hFS5SmECpD10aQyQMsEMR+tDItcImYtg6LAXN/tsrYlQTnn7NZ328eslYpQMhoZPY5GrJPrbPAstvmj6oVXXnjlpdfZ98vn88GXA5VLqKYiHmNmoLEiXY0fBmie5m/7u6+LmQOQJbAsh6B2LkuPq+4PuBTKRI8BAAA=" />
+<input type="hidden" name="If_27" value="F" />
+<input type="hidden" name="If_29" value="F" />
+<input type="hidden" name="If_31" value="T" />
+<input type="hidden" name="If_33" value="T" />
+<input type="hidden" name="If_35" value="F" />
+<input type="hidden" name="If_37" value="F" />
+<input type="hidden" name="If_39" value="F" />
+<input type="hidden" name="If_41" value="T" />
+<input type="hidden" name="If_43" value="F" />
+<input type="hidden" name="If_45" value="F" />
+<input type="hidden" name="If_47" value="F" />
+<input type="hidden" name="If_49" value="F" />
+<input type="hidden" name="If_51" value="F" />
+<input type="hidden" name="If_53" value="F" />
+<input type="hidden" name="If_55" value="F" />
+<input type="hidden" name="If_57" value="F" />
+<input type="hidden" name="If_59" value="F" />
+<input type="hidden" name="If_61" value="F" />
+<input type="hidden" name="If_63" value="F" />
+<input type="hidden" name="If_65" value="F" />
+<input type="hidden" name="If_67" value="F" />
+<input type="hidden" name="If_69" value="F" />
+<input type="hidden" name="If_71" value="F" />
+<input type="hidden" name="If_73" value="F" />
+<input type="hidden" name="If_75" value="F" />
+<input type="hidden" name="If_77" value="F" />
+<input type="hidden" name="If_79" value="T" />
+<input type="hidden" name="iterRows_13" value="VZH4sIAAAAAAAAAGWSsWsUQRTG350ExDNyOevAgJ3IRhsRbBJvg1zYnMfdkcJGxp23e0/2ZjYzs8tpIdqoEEELrbQQtMyfoqW1EmwVrQQr327uTILTzbzf+75538z+d1hyFi6mpgw0xUGKeeBRK7QBak/+fjDmXWjiYsr7iJwfLP/89XydLjfhdAhn1bwyoge4BU1SEbQUuthS7sloD53onizlWiZ1ujbylnR6PYL2om0HLSWEysP5Y9wNYzKUmsFlR6nmni5a32OqfYyKTK11ymlzsr2nPaZoudY5HGVx/b6c4i48hMZ/lYH0k7oyy9efXU2qBdVaKd97eNPvjUVirBhYU5LjsYRJxLYk9tFSxyhGaEuK0QnpxRAdqSo7mYkNi7I6C4fhLbHpvPSHTHdnGG5eEhulVCT8xJoinYht43YL8kZ0OTdrMiG1EjdRo2WlkH11gpUE+7t/jvx2K9XkQTV5MA/uk7CPPr/986MJjduwVMqswFneYPTcEVqnt/ft5ccXF74wt7XgLLSPoH4xvYv2yf7r1darr3tNgFlex9KKD04azyPvHLz78Pvx02ss2FsIVrGe4Z5Gzp9hXKfOD8Z3v3MlyFXyF/lWKp+BAgAA" />
+<input type="hidden" name="If_81" value="F" />
+<input type="hidden" name="If_83" value="F" />
+<input type="hidden" name="If_85" value="F" />
+<input type="hidden" name="If_87" value="T" />
+<input type="hidden" name="iterRows_13" value="VZH4sIAAAAAAAAAGWSsWsUQRTG360ExEvkctaBAZsgshErwSbx9pALm8t5F1KIIOPO272RvZnNzOxypojaaBEhKbTSwiJl/gix1tJaCbaKFiJY+XZzZxKcbub93vfN+2YOv8GMNXAl0YWvZOQnmPkOlUDjo3LSPfI3aBfoKB/RPpTW9eZ+/HyxLK95cD6AWTGpDOQ2roInRQh1gTYyMnNSKwfN8CEv+FLKVbI0cEaq5GYIjWnbJhoZSxQOLp3ibmmdIlcEzlmZKOppoXEdohqnqFBXWues0mfbO8phgoZqzeNRptfv8hFuwQ7U/qv0uBtWlXG2/Pjd4q/3e/egXPPFgYPX7e4dFmvDekYX0tJYTMdsjUvyUVxFyAZoChmhZdyxPlopyux4ylYM8vIs6AfrrG0dd8dMa7MftK+ylYILydzQ6DwZsjVtt3LpNGtRbkanjCvBbqNCQ0oB+aoYSwnyt/8c6e3my8n9cnJ/EtxHZp58evPnuwe1uzBT8DTHcVYj9OIJWqW3+3X/w97lz8StTjkDjROom48eoHl2+Gqh/vLLrgcwzqpY6tHRWeNJ5M2jtwe/nz6/QYKdqWAZ6wXq8TL6DBtV6vRgdPf71/1MxH8BOM5wf4ECAAA=" />
+<input type="hidden" name="If_89" value="F" />
+<input type="hidden" name="If_91" value="F" />
+<input type="hidden" name="If_93" value="F" />
+<input type="hidden" name="If_95" value="T" />
+<input type="hidden" name="iterRows_13" value="VZH4sIAAAAAAAAAFvzloG1uIhBKz2/TC8vM1kvPbVAryQ1LyW1SC81rySzpFIvBMhzyU8uzQXyfTKLSwJ4P3zsccg0YGLgcGHgSYHKBGdWpXoxMGWm+DBwp6QWJxdlFpRk5ueVMAj5ZCWWJernJOal6weXFGXmpVv7MAjAtIWlFmWmZaamlDAII6lzys/PSU3MAyrkLc5MzwPqcU4tKvEEqhJAUuWTDzaLuTgvH1W7Z15JanpqEVBOCOIVmPP9EnNTCxnqGBgxZAISSzLAMhUFDr6H+mM0vh5mAAHBsqUlDOIBRfllmSmpCq55OcAAAKlXSM4vqASGmyDIVj2QrXpQR59VKGq4OufXOyYGxigG1rLEnNLUigJGoFI+hFKwy7ufTDjTr3wfqM4Lpq6IQQChyK80Nym1qG3NVFnuKQ+6mRgYKgrATuJOfoRqMdS7Qo8WLPne2G4BNNATZiDIS1xAPcwFwIgIAfsYGFiZyanxxnoFKWkAewaC9v0BAAA=" />
+<input type="hidden" name="If_97" value="F" />
+<input type="hidden" name="If_99" value="F" />
+<input type="hidden" name="If_101" value="F" />
+<input type="hidden" name="If_103" value="T" />
+<input type="hidden" name="iterRows_13" value="VZH4sIAAAAAAAAAGWRsUvDQBTGX6MFaa20dRQh4OaQCjoIIojWoSWWQouDi8TkNZ60d+nlGloH0UWHCjro5iAoTv1TdBRHpbgqdRKcvMSGtnjb4/t9773vXecDoi6HeZt5GiWmZqOjCaQWcg2pIKKllWWVZWajJmuduKKY6H2dr5EFBSayMGn1lRI5xDwoxNIhbqFrcuIIwqiAtH5geEamalA7UxKcUHtFh2Ro20ZOKgQtAdND3DpjVTSoBBMusan0bCAXOUklhyidBb3GXMpG7Tkq0EYutfRflHD9glHDOhxB5J9SNMR+oDSdtcXe3UtstQ7+S3kPAmaKnHnEQtU1DUrRUk3mtFRWUTe3svJ2KX+y5k/W+os/qfz4+ebnU4HIDkQ9o9rAphOR6NQADbZvv18+Xsy9Si4fchySA6jQqO0hP+1cz8av3toKQNMJ1oqb3dHB/cjp7u3998nZsmyYCxv6sWLSM+7IzygHqeXBiIm7S5pjVX4BXa9+CAECAAA=" />
+<input type="hidden" name="If_105" value="F" />
+<input type="hidden" name="If_107" value="F" />
+<input type="hidden" name="If_109" value="F" />
+<input type="hidden" name="If_111" value="T" />
+<input type="hidden" name="iterRows_13" value="VZH4sIAAAAAAAAAGWQsUvDUBDGr5FCsVbaOgsFN4dXQQShS9UuKaEUWhxc5Jlc45P2Jb68hugguuhQQQfdHBwEl27+Gzo6K8VV0Ulw8iU2tMXbju/33d13/XdIegIWbccnnJnERpdI5BYKglwyeUCaqqs4ZrejeoN5sp75/DovsyUNUhWYsYZKgx1iFTRmGZC20DMFcyVzuIS8sUd9WmxTbhcbUjBulwzIxrZNFKzF0JIwN8atO04bKVdgxmM2V54NFFJXVHaMMpxo1pTHnUm7ziXaKJSW/4sSn1+jHdyHI0j8U+pU7kZK4JZLD8thQVg5/15Cao1zDAq6rh6VC9eQcA0ZXvlUEMfPNz8fGiS2IOnTdhcDN6HQ2REandp7u3y8WHhRXDXmBGRHUK3b2UFx2r+eT1+99jSAwI1uSJuDycXDfPnB7d33ydmqGqjHA8MM08qTdNXnm1FE9R1m4vYKca3WL5inTQHuAQAA" />
+<input type="hidden" name="If_113" value="F" />
+<input type="hidden" name="If_115" value="F" />
+<input type="hidden" name="If_117" value="F" />
+<input type="hidden" name="If_119" value="T" />
+<input type="hidden" name="iterRows_13" value="VZH4sIAAAAAAAAAGWQv0sDMRTHXysV6Q+pFUeh4OaQOokgQqkFaTlKocXBReJdeo30kphLj+oguuhQQQfdHASdpH+KjuKoFFdFJ8HJ3NmjLWYL38/3ve/39d4h5kpYtLmHGDWRTQRShFlEIsIUVfuorn9FbrYd/Teoq6qpz6+zPF2KwlQRktZAqdEDUoYotQxIWMQ1JRWKcqYgY+xiD+damNm5mpKU2asGpEPbJpG0QYmlYHaEK3DeIphpMOVSm2nPOpGqpKn0CGXwYNaEy/i4vcQUsYnUWuavShi/gh2yB4cQ+adUsWoGSkfkm3Pi9jm+Bv6b8e4VJAsbhWxV8gaXDtbHmvFXIX8VGiR9zMqjp+ufjyhEtiDm4VabdEREo9NDNIjbfbt4OF940Vw55CSkh1Cl7ewQedK7mk9cvnajAB0R5EiY/fHFg46Z/s3d9/Hpih5YCgf6PeLaMyn09etBTX0hapLtZSSsxi9nnEqK8gEAAA==" />
+<input type="hidden" name="If_121" value="F" />
+<input type="hidden" name="If_123" value="F" />
+<input type="hidden" name="If_125" value="F" />
+<input type="hidden" name="If_127" value="T" />
+<input type="hidden" name="If_129" value="F" />
+<input type="hidden" name="If_131" value="F" />
+<input type="hidden" name="If_133" value="T" />
+<input type="hidden" name="If_135" value="T" />
+<input type="hidden" name="If_137" value="F" />
+<input type="hidden" name="If_139" value="T" />
+<input type="hidden" name="iterRows_21" value="VZH4sIAAAAAAAAAF2RT2gTQRTGJ0kL0bShxosiwqhQEGSDQaWSi022SGr6xyRUxINMsi+baXdnNjOzMfEgFqQiPehBTwp68GYPggePgiB48OrFi6V69ezBizObP007xzfv+733vm/nD5qUAuVd3rEYbVguBJYC5oCwgCmqetaqgAJ1alHtFhcbJQW+zRuhr/9lmUp16s6Pd09mcx/jKFVGKQdkQ9BAUc4UypTXSYdkPcLcbFUJytx8GU05A/Uy8aGNHqDYWK1K78NBnc3Dugdalx71KKJCeVhZ6wVDWpw6Cs2MMco8mjwRENUa9ExL6jK9UBGEKjmmmCijhGRcoeNjyhJT4ILQ4qNh4HHigFPoDbqnhhWbKBgNDBX1sqaS7wYKvSys3MRNLvCq4B0qtSuYN/ESoZrLCGsAroLo0AZITBSugKSO8Z14eF4AMTW7Yq/gBalv7vcU1yr2wgU83yEOxaoleOi28BKX7ZAqjovadsE9TJiDrwMDoUm2nsuaYBB6vhxNDHTwM2Zny5xq9Y1++OHz4vmNfxNxFLPRZId4IXQPtC2Hfh3E1s6L06nnu9txhLrBNb6LzFMouQaCNilo/xP6cj0gva+MUtj+/ezb03M/NX5xiDd2HokAZx5tKZTWwrtXr+Ryly9aXU9GQU9H36nGniYe2ycO0snsvXn7d/PxnIaWDkNjY/pk4ZXWZyK9bHtWjfrGFT+YPfH9a6z6CfoAnQuX3eHqJk/L5Nla34zduK1OJszJ95Ia/frsr/pc99L7L+g/ovJ42EcDAAA=" />
+<input type="hidden" name="If_141" value="F" />
+<input type="hidden" name="If_143" value="F" />
+<input type="hidden" name="If_145" value="F" />
+</div>
+						
+						<tbody>
+							<table width="100%" cellspacing="0" cellpadding="0">
+									<tr>
+										<td>
+											<table  width="100%" cellspacing="0" cellpadding="0">											 <tr>
+												<td height="25" class="pageheader"><table width="118" border="0" align="left" cellpadding="0" cellspacing="0">
+													<tr> 
+													  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+													  <td align="center" background="images/midbg.png" class="textbold1">Basic Details</td>
+													  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+													</tr>
+												</td>
+											</tr>																										
+											</table>
+										</td>
+									</tr>
+									<tr>
+										<td height="20" colspan="2">
+											<table width="100%" border="0" align="center" cellpadding="0" cellspacing="1" class="tablebg">
+												<tr>
+													<td class="td_caption"><b>Organisation Chain</b></td>
+													<td class="td_field" colspan="5"><b>Defence Research and Development Organisation||Directorate of Civil Works and Estates - DRDO||Estate Management Unit (R and D) - Chennai - DRDO</b></td>
+												</tr>
+												
+												<tr>
+													<td class="td_caption"><b>Tender Reference Number</b></td>
+													<td colspan="3" class="td_field"><b>8501/EMU/CHE/E8/26-27</b></td>
+												</tr>
+												<tr>	
+													<td class="td_caption" width="20%"><b>Tender ID<b></td>
+													<td class="td_field" width="20%"><b>2026_DRDO_915624_1</b></td>
+													<td class="td_caption" width="20%">Withdrawal Allowed</td>
+													<td class="td_field" width="20%">Yes</td>
+												</tr>
+												<tr>
+													<td class="td_caption" width="20%">Tender Type</td>
+													<td class="td_field" width="20%">Open Tender</td>
+													<td class="td_caption" width="20%" >Form Of Contract</td>
+													<td class="td_field" width="20%">Works</td>
+													
+												</tr>
+												<tr>	
+													<td class="td_caption">Tender Category</td>
+													<td class="td_field">Works</td>
+													<td class="td_caption" width="20%">No. of Covers</td>
+													<td class="td_field"width="20%">2</td>
+												</tr>
+												
+												<tr>
+													<td class="td_caption">General Technical Evaluation Allowed </td>
+													<td class="td_field">No</td>
+													
+													<td class="td_caption">ItemWise Technical Evaluation Allowed</td>
+													<td class="td_field">No</td>
+												</tr>
+												<tr>
+													<td class="td_caption">Payment Mode</td>
+													<td class="td_field">Offline</td>
+													<td class="td_caption">Is Multi Currency Allowed For BOQ</td>
+													<td class="td_field">No</td>
+												</tr>	
+												
+												<tr>
+													<td class="td_caption">Is Multi Currency Allowed For Fee</td>
+													<td class="td_field">No</td>
+													<td class="td_caption">Allow Two Stage Bidding</td>
+													<td class="td_field">No</td>
+												</tr>
+											</table>
+										</td>
+									</tr>
+									<tr>
+										<td class="td_space">
+											&nbsp;
+										</td>
+									</tr>
+									
+									
+									 <!-- <span jwcid="@If" condition="ognl:corrigendumDocuments">
+									<tr>
+										<td height="25" class="pageheader"><table width="175" height="25" border="0" cellpadding="0" cellspacing="0">
+												<tr> 
+												  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25" /></td>
+												  <td align="left" background="images/midbg.png" class="textbold1">Latest Corrigendum List</td>
+												  <td width="10"><img src="images/rightcurve.png" width="10" height="25" /></td>
+												</tr></table>
+										</td>
+									</tr>
+									
+									<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" class="tablebg">
+									<tr>
+										<td height="20" colspan="2">
+											<table jwcid="corrigendumDocumenttable@Contrib:TableView" 
+													source="ognl:corrWorkItemDocList"
+													columns="ognl:corrigendumDocumentsColumnList"
+													pageSize="-1" 
+													width="100%" cellspacing="1" cellpadding="0" class="list_table">
+													<tr class="list_header">
+														<td width="5%">S.No</td>
+														<td width="40">Corrigendum Title</td>
+														<td width="40%">Corrigendum Type</td>
+														<td width="15%">View</td>
+													</tr>
+													
+													<tr jwcid="corrigendumDocumentsRows" onMouseOver="javascript: rollOver(this, 1);" onMouseOut="javascript: rollOver(this, 0);">
+														<td align="left"><span jwcid="@Insert" value="ognl:currentCorrDoc.sno" /></td>
+														<td align="left"><span jwcid="@Insert" value="ognl:currentCorrDoc.documentName" /></td>
+														<td align="left"><span jwcid="@Insert" value="ognl:currentCorrDoc.documentType" /></td>
+														<td><span jwcid="@DirectLink" listener="listener:doViewCorrHistory" parameters="ognl:secureCorrId" onClick="return popUp(this, 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');" title="View Corrigendum History" ><img src="images/view.png" border="0" align="absmiddle" /></span></td>
+													</tr>						                																
+													
+											</table>
+									</td>
+									</tr>
+									</table>
+									</span> -->
+									
+									
+
+									<tr>
+										<td width="100%" colspan="2">
+											<table width="100%" cellspacing="2" cellpadding="2" border="0">
+												<tr>
+												<span id="If_0_23">
+													<td width="40%" valign="top">
+															<table width="100%" cellspacing="0" cellpadding="0">
+																	<tr> 
+																		<td height="25" class="pageheader">
+																		<table width="172" height="25" border="0" cellpadding="0" cellspacing="0">
+																			<tr> 
+																			  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+																			  <td align="center" background="images/midbg.png" class="textbold1">Payment Instruments</td>
+																			  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+																			</tr></table>
+																		</td>
+																	 </tr>
+																	 <tr>
+																		<td height="20" colspan="2"><table width="100%" border="0" align="left" cellpadding="0" cellspacing="0" class="tablebg">
+																			<tr> 
+																				<td valign="top">
+																					<table width="100%" border="0" cellspacing="1" cellpadding="1">
+																							
+																				
+																						<span id="If_21">
+																							<tr> 
+																								<td width="10%" class="td_caption" valign="top"><b>Offline</b></td>
+																								<td width="90%" valign="top" class="td_field">
+																									<table width="100%" cellspacing="0" cellpadding="0" class="table_list">
+																										<tr>
+																											<td valign="top">
+																												<span id="If_23">
+																													
+
+<table cellpadding="0" width="100%" cellspacing="1" style="border-collapse:collapse;" id="offlineInstrumentsTableView" class="list_table">
+	
+																														<tr class="list_header" >
+																															<td width="5%" >S.No</td>
+																															<td width="40%">Instrument Type</td>																					
+																														</tr>
+																														
+
+
+	<tr class="even" id="informal">
+		
+																															<td>1</td>
+																															<td>FDR</td>
+																															
+																														
+	</tr>
+
+	<tr class="odd" id="informal_0">
+		
+																															<td>2</td>
+																															<td>Bank Guarantee</td>
+																															
+																														
+	</tr>
+
+
+
+																													
+</table>
+
+
+																												</span>
+																												
+																											</td>
+																										</tr>
+																									</table>
+																								</td>	
+																							</tr>																												
+																						</span>
+																					</table>
+																				</td>
+																			</tr>
+																		</table>
+																	</td>
+																</tr>		
+															</table>
+													</td>
+													</span>
+													<td width="60%" valign="top">
+														
+														<table width="100%" cellspacing="0" cellpadding="0">
+															<tr> 
+																<td height="25" class="pageheader">
+																	<table width="260" height="25" border="0" cellpadding="0" cellspacing="0">
+																		<tr> 
+																		  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+																		  <td align="center" background="images/midbg.png" class="textbold1">Covers Information, No. Of Covers - 2
+																		  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+																		</tr>
+																	</table>
+																</td>
+															 </tr>
+															 <tr>
+																<td height="20" colspan="2">
+																	<table width="100%" align="left" cellpadding="0" cellspacing="0" class="tablebg">
+																		<tr>
+																			<td>	
+																				<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" class="list_table">
+																					<tr>
+																						<td>
+																							<span id="If_25">
+																								
+
+<table width="100%" cellspacing="1" id="packetTableView" cellpadding="0">
+	
+																									<tr class="list_header">
+																										<td width="15%" class="td_caption">Cover No</td>
+																										<td width="30%" class="td_caption"><b>Cover Type</b></td>
+																										<td width="20%" class="td_caption">Description</td>
+																										<td width="20%" class="td_caption">Document Type</td>
+																									</tr>
+																									
+
+
+	<tr id="informal_1">
+		
+																										       <td class="td_field">1</td>
+																												<td class="td_field">Fee/PreQual/Technical</td>
+																												<td class="td_field">NIT for Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi throug</td>
+																												<td class="td_field">.pdf</td>
+																															
+																									
+	</tr>
+
+	<tr id="informal_2">
+		
+																										       <td class="td_field"></td>
+																												<td class="td_field"></td>
+																												<td class="td_field">ENQ for Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi throug</td>
+																												<td class="td_field">.pdf</td>
+																															
+																									
+	</tr>
+
+	<tr id="informal_3">
+		
+																										       <td class="td_field"></td>
+																												<td class="td_field"></td>
+																												<td class="td_field">Provide Enlistment Copy</td>
+																												<td class="td_field">.pdf</td>
+																															
+																									
+	</tr>
+
+	<tr id="informal_4">
+		
+																										       <td class="td_field"></td>
+																												<td class="td_field"></td>
+																												<td class="td_field">Provide scanned copy of EMD</td>
+																												<td class="td_field">.pdf</td>
+																															
+																									
+	</tr>
+
+	<tr id="informal_5">
+		
+																										       <td class="td_field"></td>
+																												<td class="td_field"></td>
+																												<td class="td_field">Annex II</td>
+																												<td class="td_field">.pdf</td>
+																															
+																									
+	</tr>
+
+	<tr id="informal_6">
+		
+																										       <td class="td_field"></td>
+																												<td class="td_field"></td>
+																												<td class="td_field">BGB Proforma</td>
+																												<td class="td_field">.pdf</td>
+																															
+																									
+	</tr>
+
+	<tr id="informal_7">
+		
+																										       <td class="td_field">2</td>
+																												<td class="td_field">Finance</td>
+																												<td class="td_field">BOQ for Provision of Maintenance Services at Residential Area at DRDO Estates CVRDE, Avadi through M</td>
+																												<td class="td_field">.xls</td>
+																															
+																									
+	</tr>
+
+
+
+																								
+</table>
+
+
+																							</span>
+																							
+																						</td>
+																					</tr>
+																				</table>
+																			</td>
+																		</tr>
+																	</table>
+																</td>
+															</tr>	
+														</table>
+													
+													</td>
+												</tr>
+											</table>
+										</td>
+									</tr>
+									 <tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>
+									<!-- <tr>
+										<td align="right">
+											<span jwcid="@If" condition="ognl:showNsdDocumentDetails">
+												<span jwcid="@DirectLink" listener="listener:doViewOtherImportantDocDetails" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');" title="Other Important Documents Details" class="blue_link"><img src="images/doc.png" border="0" align="absmiddle" /> View Other Important Documents Details</span>
+											</span>	
+										</td>
+									</tr> -->
+									
+									<tr>
+										
+									</tr>
+
+									 <tr>
+										<td class="td_space">
+											&nbsp;
+										</td>
+									</tr> 
+									
+								 	 	 
+							
+									<tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>
+												<tr>
+													<td>
+														<table width="100%" cellspacing="1" cellpadding="1" class="table_list">	
+															<tr>
+																<span id="If_31">
+																	<td width="50%" valign="top">
+																		<table width="100%" cellspacing="0" cellpadding="0" class="list">
+																			<tr> 
+																				<td height="25" class="pageheader">
+																					<table width="310" height="25" border="0" cellpadding="0" cellspacing="0">
+																						<tr> 
+																							<td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+																							<td align="center" background="images/midbg.png" class="textbold1">Tender Fee Details, [Total Fee in &#8377; <span class="mandatory">*</span>  - 0.00]</td>
+																							<td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+																						</tr>
+																					</table>
+																				</td>
+																			</tr>
+																			<tr>	
+																				<td height="20">
+																					<table width="100%" border="0" align="center" cellpadding="0" cellspacing="1" class="tablebg">
+																						<tr>
+																							<span id="If_33">
+																								<td class="td_caption" width="35%" valign="top">Tender Fee in &#8377;  
+																									
+																								</td>
+																								<td class="td_field" valign="top">0.00</td>
+																							</span>	
+																							
+																						</tr>
+																						
+																						<tr>	
+																							<td class="td_caption" width="30%" valign="top">Fee Payable To</td>
+																							<td class="td_field" valign="top">Nil</td>
+																							<td class="td_caption" width="30%" valign="top">Fee Payable At</td>
+																							<td class="td_field" valign="top">Nil</td>
+																						</tr>
+																						<tr>
+																							<td class="td_caption" width="30%" valign="top">Tender Fee Exemption Allowed</td>
+																							<td class="td_field" valign="top">No</td>
+																						</tr>
+																						
+																					</table>
+																				</td>
+																			</tr>
+																		</table>
+																	</td>		
+																</span>
+																<span id="If_41">
+																	<td width="50%" valign="top">
+																		<table width="100%" cellspacing="0" cellpadding="0" class="list">
+																			<tr> 
+																				<td height="25" class="pageheader">
+																					<table width="172" height="25" border="0" cellpadding="0" cellspacing="0">
+																						<tr> 
+																						  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+																								<td align="center" background="images/midbg.png" class="textbold1">EMD Fee Details</td>
+																								<td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+																						</tr>
+																					</table>
+																				</td>
+																			</tr>
+																			<tr>	
+																				<td height="20">
+																					<table width="100%" border="0" align="center" cellpadding="0" cellspacing="1" class="tablebg">
+																						<tr>	
+																							<td class="td_caption" width="30%" valign="top">EMD Amount in &#8377; 
+																								
+																							</td>
+																							<td class="td_field" valign="top">13,662</td>
+																							<td class="td_caption" width="30%" valign="top">EMD Exemption Allowed</td>
+																							<td class="td_field" valign="top">Yes</td>
+																						</tr>
+																													
+																						<tr>
+																							<td class="td_caption" width="30%" valign="top">EMD Fee Type </td>
+																							<td class="td_field" valign="top">fixed </td>
+																							<td class="td_caption" width="30%" valign="top">EMD Percentage</td>
+																							<td class="td_field" valign="top">NA</td>
+																						</tr>
+																												
+																						<tr>	
+																							<td class="td_caption" width="30%" valign="top">EMD Payable To</td>
+																							<td class="td_field" valign="top">GM DRDO</td>
+																							<td class="td_caption" width="30%" valign="top">EMD Payable At</td>
+																							<td class="td_field" valign="top">DRDO</td>
+																						</tr>
+																						<tr>
+																								
+																								
+																						</tr>
+																						
+																						<tr>
+																								
+																								
+																						</tr>					
+																					</table>
+																				</td>
+																			</tr>
+																		</table>
+																	</td>
+																</span>	
+															</tr>
+														</table>
+													</td>
+												</tr>
+												<tr><td>&nbsp;</td></tr>
+												
+												
+										<tr>
+											<td width="100%" colspan="2">
+												<table width="100%" cellspacing="1" cellpadding="1" class="table_list" >																			
+												<tr>
+													
+														
+													
+													</tr>
+												</table>
+											</td>
+										</tr>	
+										<!-- 
+										<tr><td>&nbsp;</td></tr>
+										</span>
+						
+									<tr>
+										<td>&nbsp;</td>
+									</tr>
+									
+									<tr>
+										<td align="right">
+											<span jwcid="@If" condition="ognl:enableTemplateDetail">
+												<span jwcid="@DirectLink" listener="listener:doViewGTETemplateDetails" parameters="ognl:secureTempId" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');" title="View General Technical Evaluation" class="blue_link"><img src="images/doc.png" border="0" align="absmiddle" /> View GTE Details</span>
+											</span>
+											
+										</td>
+									</tr>
+									<tr>
+										<td>&nbsp;</td>
+									</tr>	
+									<tr>
+										<td align="right">
+										<span jwcid="@If" condition="ognl:enableMclTenderDetails">
+											<span jwcid="@DirectLink" listener="listener:doViewMCLTenderDetails" parameters="ognl:securePrintEnc" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');" title="Details of Work/Service" class="blue_link"><img src="images/doc.png" border="0" align="absmiddle" /> View <span jwcid = "@Insert" value="ognl:tenderCategoryType"/> Experience Details</span>
+										</span>	
+										</td>
+									</tr>-->
+									<tr>
+										<td>&nbsp;</td>
+									</tr>																	
+									<tr> 
+										<td height="25" class="pageheader"><table width="172" height="25" border="0" cellpadding="0" cellspacing="0">
+											<tr> 
+											  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+											  <td align="center" background="images/midbg.png" class="textbold1">Work Item Details</td>
+											  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+											</tr></table>
+										</td>
+									 </tr>
+									 <tr>	
+										<td height="20">
+										<table width="100%" border="0" align="center" cellpadding="0" cellspacing="1" class="tablebg">
+													<tr>
+														<td class="td_caption"><b>Title</b></td>
+														<td class="td_field" colspan="5"><B>Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi through Mosquito Control and General Disinfestations Services</B></td>
+													</tr>
+													<tr>
+														<td class="td_caption"><b>Work Description</b></td>
+														<td class="td_field" colspan="5"><b>Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi through Mosquito Control and General Disinfestations Services</b></td>
+													</tr>
+													<tr>
+														<td class="td_caption"><b>NDA/Pre Qualification</b></td>
+														<td class="td_field" colspan="5"><b>Please refer Tender documents.</b></td>
+													</tr>
+													
+													<tr>
+														<td class="td_caption"><b>Independent External Monitor/Remarks</b></td>
+														<td class="td_field" colspan="5"><b>NA</b></td>
+													</tr>
+													
+													<tr>
+														
+														<span>
+															<td width="20%" valign="top" class="td_caption"><b>Tender Value in &#8377; </b></td>
+															<td valign="top" class="td_field">NA</td>
+														</span>
+															<td width="20%" valign="top" class="td_caption"><b>Product Category</b></td>
+															<td valign="top" class="td_field">Miscellaneous Works </td>
+															<td width="15%" valign="top" class="td_caption"><b>Sub category</b></td>
+															<td valign="top" class="td_field">NA&nbsp;</td>
+													</tr>	
+													<tr>
+														<td width="15%" valign="top" class="td_caption"><b>Contract Type</b></td>
+														<td valign="top" class="td_field">Tender</td>
+														<td width="20%" class="td_caption" valign="top"><b>Bid Validity(Days)</b></td>
+														<td valign="top" class="td_field">120</td>
+														<td valign="top" class="td_caption"><b>Period Of Work(Days)</b></td>
+														<td valign="top" class="td_field">365&nbsp;</td>
+													</tr>	
+													<tr>	
+														<td width="20%" class="td_caption" valign="top"><b>Location</b></td>
+														<td valign="top" class="td_field">CHENNAI</td>
+														<td width="20%" class="td_caption" valign="top"><b>Pincode</b></td>
+														<td valign="top" class="td_field">600054 </td>																	
+														<td width="20%" class="td_caption" valign="top"><b>Pre Bid Meeting Place</b></td>
+														<td valign="top" class="td_field">NA&nbsp;</td>
+													</tr>
+													<tr>	
+														<td width="15%" class="td_caption" valign="top"><b>Pre Bid Meeting Address</b></td>
+														<td valign="top" class="td_field">NA&nbsp;</td>
+														<td width="15%" class="td_caption" valign="top"><b>Pre Bid Meeting Date</b></td>
+														<td valign="top" class="td_field">NA&nbsp;</td>
+														<td width="15%" class="td_caption" valign="top"><b>Bid Opening Place</b></td>
+														<td valign="top" class="td_field">EMU R AND D CHENNAI</td>
+													</tr>
+													<tr>	
+														<td width="15%" class="td_caption" valign="top"><b>Should Allow NDA Tender</b></td>
+														<td valign="top" class="td_field">No&nbsp;</td>
+														<td width="15%" class="td_caption" valign="top"><b>Allow Preferential Bidder</b></td>
+														<td valign="top" class="td_field">No</td>
+																																											
+													</tr>
+													
+													<tr>
+														
+													</tr>
+													
+													<tr>
+														
+													
+														
+													</tr>
+																																					
+												</table>
+										  </td>						 
+									</tr>
+									<tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>	
+									
+									
+																										
+										
+
+									
+																	 
+									 <tr> 
+										<td height="25" class="pageheader"><table width="172" height="25" border="0" cellpadding="0" cellspacing="0">
+											<tr> 
+											  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+											  <td align="center" background="images/midbg.png" class="textbold1"><b>Critical Dates</b></td>
+											  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+											</tr></table>
+										</td>
+									 </tr>
+									 <tr>									
+										  <td height="20">
+											<table width="100%" border="0" align="center" cellpadding="0" cellspacing="1" class="tablebg">
+												
+											
+													  
+												<tr> 
+													<td width="20%" class="td_caption"><b>Published Date</b></td>
+													<td width="20%" class="td_field">02-Jul-2026 06:55 PM</td>
+													<td width="20%" class="td_caption"><b>Bid Opening Date</b></td>
+													<td width="20%"class="td_field">17-Jul-2026 03:00 PM</td>
+													
+												</tr>
+												<tr> 
+													<td width="30%" class="td_caption"><b>Document Download / Sale Start Date</b></td>
+													<td width="20%" class="td_field">02-Jul-2026 06:55 PM</td>
+													<td width="30%" class="td_caption"><b>Document Download / Sale End Date</b></td>
+													<td width="20%" class="td_field">16-Jul-2026 03:00 PM</td>													
+												</tr>
+												<tr> 
+													<td width="20%" class="td_caption"><b>Clarification Start Date</b></td>
+													<td width="20%" class="td_field">NA</td>
+													<td width="20%"class="td_caption"><b>Clarification End Date</b></td>
+													<td width="20%" class="td_field">NA</td>
+												</tr>
+												<tr> 
+													<td width="20%" class="td_caption"><b>Bid Submission Start Date</b></td>
+													<td width="20%" class="td_field">02-Jul-2026 06:55 PM </td>
+													<td width="20%" class="td_caption"><b>Bid Submission End Date</b></td>
+													<td width="20%"class="td_field">16-Jul-2026 03:00 PM</td>
+												</tr>												
+												
+												
+												
+											</table>
+										</td>
+									</tr>
+								 	<tr>
+										<td class="td_space">
+											&nbsp;
+										</td>
+									</tr>
+																									
+									<tr> 
+										<td height="25" class="pageheader"><table width="172" height="25" border="0" cellpadding="0" cellspacing="0">
+											<tr> 
+											  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+											  <td align="center" background="images/midbg.png" class="textbold1">Tenders Documents </td>																	  
+											  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+											</tr></table>
+										</td>
+									 </tr>
+									 <tr>
+										<td height="20">
+											<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" class="tablebg">																	
+											<tr> 
+											  <td valign="top">
+												<table width="100%" border="0" cellspacing="1" cellpadding="1">
+													<tr> 
+														<td width="12%" class="td_caption" valign="top"><b>NIT Document</b></td>
+														<td class="td_field" valign="top">
+															<span id="If_79">
+																<table width="100%" cellspacing="1" cellpadding="0">
+																	<tr>
+																		<td align="left">
+																			
+
+<table border="0" cellpadding="0" width="100%" cellspacing="1" id="table" class="list_table">
+	
+																					<tr class="list_header">																														
+																						<td width="5%">S.No</td>
+																						<td width="35%">Document Name</td>
+																						<td width="45%">Description</td>
+																						<td width="15%">Document Size (in KB)</td>																							
+																					</tr>					            																										
+																					
+
+
+	<tr id="informal_8">
+		
+																						<td class="td_field">1</td>
+																						<td class="td_field">
+																							
+																							
+																							<span>
+																								
+																								<span>
+																									<a id="docDownoad" href="/eprocure/app?component=docDownoad&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Tendernotice_1.pdf</a>
+																								</span>		
+																							</span>
+																							
+																							<span>
+																								<span id="If_87">
+																									<a id="DirectLink_1" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" href="/eprocure/app?component=%24DirectLink_1&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAGWSsWsUQRTG350ExDNyOevAgJ3IRhsRbBJvg1zYnMfdkcJGxp23e0%2F2ZjYzs8tpIdqoEEELrbQQtMyfoqW1EmwVrQQr327uTILTzbzf%2B75538z%2Bd1hyFi6mpgw0xUGKeeBRK7QBak%2F%2BfjDmXWjiYsr7iJwfLP%2F89XydLjfhdAhn1bwyoge4BU1SEbQUuthS7sloD53onizlWiZ1ujbylnR6PYL2om0HLSWEysP5Y9wNYzKUmsFlR6nmni5a32OqfYyKTK11ymlzsr2nPaZoudY5HGVx%2Fb6c4i48hMZ%2FlYH0k7oyy9efXU2qBdVaKd97eNPvjUVirBhYU5LjsYRJxLYk9tFSxyhGaEuK0QnpxRAdqSo7mYkNi7I6C4fhLbHpvPSHTHdnGG5eEhulVCT8xJoinYht43YL8kZ0OTdrMiG1EjdRo2WlkH11gpUE%2B7t%2Fjvx2K9XkQTV5MA%2Fuk7CPPr%2F986MJjduwVMqswFneYPTcEVqnt%2Fft5ccXF74wt7XgLLSPoH4xvYv2yf7r1darr3tNgFlex9KKD04azyPvHLz78Pvx02ss2FsIVrGe4Z5Gzp9hXKfOD8Z3v3MlyFXyF%2FlWKp%2BBAgAA">
+																										<img src="images/certificate.png" border="0" align="absmiddle" />&nbsp;
+																									</a>
+																								</span>
+																							</span>
+																						</td>
+																						<td align="left">
+																							NIT for Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi through Mosquito Control and General Disinfestations Services
+																						</td>
+																						<td align="right">
+																							774.80
+																						</td>
+																																														
+																					
+	</tr>
+
+	<tr id="informal_9">
+		
+																						<td class="td_field">2</td>
+																						<td class="td_field">
+																							
+																							
+																							<span>
+																								
+																								<span>
+																									<a id="docDownoad_0" href="/eprocure/app?component=docDownoad&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Tendernotice_2.pdf</a>
+																								</span>		
+																							</span>
+																							
+																							<span>
+																								<span id="If_95">
+																									<a id="DirectLink_1_0" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" href="/eprocure/app?component=%24DirectLink_1&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAGWSsWsUQRTG360ExEvkctaBAZsgshErwSbx9pALm8t5F1KIIOPO272RvZnNzOxypojaaBEhKbTSwiJl%2Fgix1tJaCbaKFiJY%2BXZzZxKcbub93vfN%2B2YOv8GMNXAl0YWvZOQnmPkOlUDjo3LSPfI3aBfoKB%2FRPpTW9eZ%2B%2FHyxLK95cD6AWTGpDOQ2roInRQh1gTYyMnNSKwfN8CEv%2BFLKVbI0cEaq5GYIjWnbJhoZSxQOLp3ibmmdIlcEzlmZKOppoXEdohqnqFBXWues0mfbO8phgoZqzeNRptfv8hFuwQ7U%2Fqv0uBtWlXG2%2FPjd4q%2F3e%2FegXPPFgYPX7e4dFmvDekYX0tJYTMdsjUvyUVxFyAZoChmhZdyxPlopyux4ylYM8vIs6AfrrG0dd8dMa7MftK%2BylYILydzQ6DwZsjVtt3LpNGtRbkanjCvBbqNCQ0oB%2BaoYSwnyt%2F8c6e3my8n9cnJ%2FEtxHZp58evPnuwe1uzBT8DTHcVYj9OIJWqW3%2B3X%2Fw97lz8StTjkDjROom48eoHl2%2BGqh%2FvLLrgcwzqpY6tHRWeNJ5M2jtwe%2Fnz6%2FQYKdqWAZ6wXq8TL6DBtV6vRgdPf71%2F1MxH8BOM5wf4ECAAA%3D">
+																										<img src="images/certificate.png" border="0" align="absmiddle" />&nbsp;
+																									</a>
+																								</span>
+																							</span>
+																						</td>
+																						<td align="left">
+																							ENQ for Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi through Mosquito Control and General Disinfestations Services
+																						</td>
+																						<td align="right">
+																							508.01
+																						</td>
+																																														
+																					
+	</tr>
+
+	<tr id="informal_10">
+		
+																						<td class="td_field">3</td>
+																						<td class="td_field">
+																							
+																							
+																							<span>
+																								
+																								<span>
+																									<a id="docDownoad_1" href="/eprocure/app?component=docDownoad&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Tendernotice_3.pdf</a>
+																								</span>		
+																							</span>
+																							
+																							<span>
+																								<span id="If_103">
+																									<a id="DirectLink_1_1" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" href="/eprocure/app?component=%24DirectLink_1&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFvzloG1uIhBKz2%2FTC8vM1kvPbVAryQ1LyW1SC81rySzpFIvBMhzyU8uzQXyfTKLSwJ4P3zsccg0YGLgcGHgSYHKBGdWpXoxMGWm%2BDBwp6QWJxdlFpRk5ueVMAj5ZCWWJernJOal6weXFGXmpVv7MAjAtIWlFmWmZaamlDAII6lzys%2FPSU3MAyrkLc5MzwPqcU4tKvEEqhJAUuWTDzaLuTgvH1W7Z15JanpqEVBOCOIVmPP9EnNTCxnqGBgxZAISSzLAMhUFDr6H%2BmM0vh5mAAHBsqUlDOIBRfllmSmpCq55OcAAAKlXSM4vqASGmyDIVj2QrXpQR59VKGq4OufXOyYGxigG1rLEnNLUigJGoFI%2BhFKwy7ufTDjTr3wfqM4Lpq6IQQChyK80Nym1qG3NVFnuKQ%2B6mRgYKgrATuJOfoRqMdS7Qo8WLPne2G4BNNATZiDIS1xAPcwFwIgIAfsYGFiZyanxxnoFKWkAewaC9v0BAAA%3D">
+																										<img src="images/certificate.png" border="0" align="absmiddle" />&nbsp;
+																									</a>
+																								</span>
+																							</span>
+																						</td>
+																						<td align="left">
+																							Provide Enlistment copy
+																						</td>
+																						<td align="right">
+																							59.52
+																						</td>
+																																														
+																					
+	</tr>
+
+	<tr id="informal_11">
+		
+																						<td class="td_field">4</td>
+																						<td class="td_field">
+																							
+																							
+																							<span>
+																								
+																								<span>
+																									<a id="docDownoad_2" href="/eprocure/app?component=docDownoad&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Tendernotice_4.pdf</a>
+																								</span>		
+																							</span>
+																							
+																							<span>
+																								<span id="If_111">
+																									<a id="DirectLink_1_2" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" href="/eprocure/app?component=%24DirectLink_1&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAGWRsUvDQBTGX6MFaa20dRQh4OaQCjoIIojWoSWWQouDi8TkNZ60d%2BnlGloH0UWHCjro5iAoTv1TdBRHpbgqdRKcvMSGtnjb4%2Ft9773vXecDoi6HeZt5GiWmZqOjCaQWcg2pIKKllWWVZWajJmuduKKY6H2dr5EFBSayMGn1lRI5xDwoxNIhbqFrcuIIwqiAtH5geEamalA7UxKcUHtFh2Ro20ZOKgQtAdND3DpjVTSoBBMusan0bCAXOUklhyidBb3GXMpG7Tkq0EYutfRflHD9glHDOhxB5J9SNMR%2BoDSdtcXe3UtstQ7%2BS3kPAmaKnHnEQtU1DUrRUk3mtFRWUTe3svJ2KX%2By5k%2FW%2Bos%2Fqfz4%2BebnU4HIDkQ9o9rAphOR6NQADbZvv18%2BXsy9Si4fchySA6jQqO0hP%2B1cz8av3toKQNMJ1oqb3dHB%2Fcjp7u3998nZsmyYCxv6sWLSM%2B7IzygHqeXBiIm7S5pjVX4BXa9%2BCAECAAA%3D">
+																										<img src="images/certificate.png" border="0" align="absmiddle" />&nbsp;
+																									</a>
+																								</span>
+																							</span>
+																						</td>
+																						<td align="left">
+																							Provide scanned copy of EMD
+																						</td>
+																						<td align="right">
+																							19.94
+																						</td>
+																																														
+																					
+	</tr>
+
+	<tr id="informal_12">
+		
+																						<td class="td_field">5</td>
+																						<td class="td_field">
+																							
+																							
+																							<span>
+																								
+																								<span>
+																									<a id="docDownoad_3" href="/eprocure/app?component=docDownoad&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Tendernotice_5.pdf</a>
+																								</span>		
+																							</span>
+																							
+																							<span>
+																								<span id="If_119">
+																									<a id="DirectLink_1_3" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" href="/eprocure/app?component=%24DirectLink_1&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAGWQsUvDUBDGr5FCsVbaOgsFN4dXQQShS9UuKaEUWhxc5Jlc45P2Jb68hugguuhQQQfdHBwEl27%2BGzo6K8VV0Ulw8iU2tMXbju%2F33d13%2FXdIegIWbccnnJnERpdI5BYKglwyeUCaqqs4ZrejeoN5sp75%2FDovsyUNUhWYsYZKgx1iFTRmGZC20DMFcyVzuIS8sUd9WmxTbhcbUjBulwzIxrZNFKzF0JIwN8atO04bKVdgxmM2V54NFFJXVHaMMpxo1pTHnUm7ziXaKJSW%2F4sSn1%2BjHdyHI0j8U%2BpU7kZK4JZLD8thQVg5%2F15Cao1zDAq6rh6VC9eQcA0ZXvlUEMfPNz8fGiS2IOnTdhcDN6HQ2REandp7u3y8WHhRXDXmBGRHUK3b2UFx2r%2BeT1%2B99jSAwI1uSJuDycXDfPnB7d33ydmqGqjHA8MM08qTdNXnm1FE9R1m4vYKca3WL5inTQHuAQAA">
+																										<img src="images/certificate.png" border="0" align="absmiddle" />&nbsp;
+																									</a>
+																								</span>
+																							</span>
+																						</td>
+																						<td align="left">
+																							Annex II
+																						</td>
+																						<td align="right">
+																							27.70
+																						</td>
+																																														
+																					
+	</tr>
+
+	<tr id="informal_13">
+		
+																						<td class="td_field">6</td>
+																						<td class="td_field">
+																							
+																							
+																							<span>
+																								
+																								<span>
+																									<a id="docDownoad_4" href="/eprocure/app?component=docDownoad&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Tendernotice_6.pdf</a>
+																								</span>		
+																							</span>
+																							
+																							<span>
+																								<span id="If_127">
+																									<a id="DirectLink_1_4" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" href="/eprocure/app?component=%24DirectLink_1&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAGWQv0sDMRTHXysV6Q%2BpFUeh4OaQOokgQqkFaTlKocXBReJdeo30kphLj%2BoguuhQQQfdHASdpH%2BKjuKoFFdFJ8HJ3NmjLWYL38%2F3ve%2F39d4h5kpYtLmHGDWRTQRShFlEIsIUVfuorn9FbrYd%2FTeoq6qpz6%2BzPF2KwlQRktZAqdEDUoYotQxIWMQ1JRWKcqYgY%2BxiD%2BdamNm5mpKU2asGpEPbJpG0QYmlYHaEK3DeIphpMOVSm2nPOpGqpKn0CGXwYNaEy%2Fi4vcQUsYnUWuavShi%2Fgh2yB4cQ%2BadUsWoGSkfkm3Pi9jm%2BBv6b8e4VJAsbhWxV8gaXDtbHmvFXIX8VGiR9zMqjp%2BufjyhEtiDm4VabdEREo9NDNIjbfbt4OF940Vw55CSkh1Cl7ewQedK7mk9cvnajAB0R5EiY%2FfHFg46Z%2Fs3d9%2FHpih5YCgf6PeLaMyn09etBTX0hapLtZSSsxi9nnEqK8gEAAA%3D%3D">
+																										<img src="images/certificate.png" border="0" align="absmiddle" />&nbsp;
+																									</a>
+																								</span>
+																							</span>
+																						</td>
+																						<td align="left">
+																							BGB Proforma
+																						</td>
+																						<td align="right">
+																							192.67
+																						</td>
+																																														
+																					
+	</tr>
+
+
+
+																			
+</table>
+
+
+																		</td>
+																	</tr>
+																</table>
+																</span>
+																																		
+														</td>
+													</tr>
+													
+													 
+													
+													<!-- PreBid Meeting Document Starts -->
+													
+													  
+													<!-- PreBid Meeting Document Ends -->
+													
+													<span>
+														<span id="If_133">
+															<span id="If_135">
+																<tr>
+																	<td align="right" class="td_space" colspan="2">
+																		
+																		<span>
+																			<a id="DirectLink_8" href="/eprocure/app?component=%24DirectLink_8&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T"><img src="images/zipicon.png" align="absmiddle" title="Download the packet document as zipicon" border="0" /> Download as zip file</a>
+																		</span>
+																	</td>
+																</tr>
+															</span>
+														</span> 
+														<tr> 
+															<td class="td_caption" valign="top"><b>Work Item Documents</b></td>
+															<td class="td_field">
+															
+																<span id="If_139">
+																		
+
+<table width="100%" cellspacing="1" id="workItemDocumenttable" class="list_table" cellpadding="0">
+	
+																			<tr class="list_header">
+																				<td width="5%">S.No</td>
+																				<td width="25%">Document Type</td>		
+																				<td width="30%">Document Name</td>
+																				<td width="25%">Description</td>
+																				<td width="15%">Document Size (in KB)</td>																			
+																			</tr>
+																			
+
+
+	<tr class="even" id="informal_14">
+		
+																				<td align="left">1</td>   
+																				<td align="left">BOQ</td>	     																													
+																				<td align="left">
+																				
+																				
+																				<span>
+																					
+																					<span>
+																						BOQ_962251.xls</span>
+																				</span>
+																				<a id="DirectLink_9" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_9&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAF2RT2gTQRTGJ0kL0bShxosiwqhQEGSDQaWSi022SGr6xyRUxINMsi%2BbaXdnNjOzMfEgFqQiPehBTwp68GYPggePgiB48OrFi6V69ezBizObP007xzfv%2B733vm%2FnD5qUAuVd3rEYbVguBJYC5oCwgCmqetaqgAJ1alHtFhcbJQW%2BzRuhr%2F9lmUp16s6Pd09mcx%2FjKFVGKQdkQ9BAUc4UypTXSYdkPcLcbFUJytx8GU05A%2FUy8aGNHqDYWK1K78NBnc3Dugdalx71KKJCeVhZ6wVDWpw6Cs2MMco8mjwRENUa9ExL6jK9UBGEKjmmmCijhGRcoeNjyhJT4ILQ4qNh4HHigFPoDbqnhhWbKBgNDBX1sqaS7wYKvSys3MRNLvCq4B0qtSuYN%2FESoZrLCGsAroLo0AZITBSugKSO8Z14eF4AMTW7Yq%2FgBalv7vcU1yr2wgU83yEOxaoleOi28BKX7ZAqjovadsE9TJiDrwMDoUm2nsuaYBB6vhxNDHTwM2Zny5xq9Y1%2B%2BOHz4vmNfxNxFLPRZId4IXQPtC2Hfh3E1s6L06nnu9txhLrBNb6LzFMouQaCNilo%2FxP6cj0gva%2BMUtj%2B%2Fezb03M%2FNX5xiDd2HokAZx5tKZTWwrtXr%2BRyly9aXU9GQU9H36nGniYe2ycO0snsvXn7d%2FPxnIaWDkNjY%2Fpk4ZXWZyK9bHtWjfrGFT%2BYPfH9a6z6CfoAnQuX3eHqJk%2FL5Nla34zduK1OJszJ95Ia%2Ffrsr%2Fpc99L7L%2Bg%2FovJ42EcDAAA%3D">
+																					<img src="images/certificate.png" border="0" alt="Digital Signature"/>
+																				</a>
+																				</td>
+																				<td align="left">BOQ for Provision of Maintenance Services at Residential Area at DRDO Estates at CVRDE, Avadi through Mosquito Control and General Disinfestations Services</td>																		
+																				<td align="right">255.00</td>																		
+																			
+	</tr>
+
+
+
+																		
+</table>
+
+
+																	</span>
+																	
+																
+															</td>
+														</tr>
+													</span>	
+												</table>
+											</td>
+											</tr>
+												</table>
+										</td>
+									</tr>									
+									 
+									 
+									 <!--
+									 <tr>
+										<td class="td_space">
+											&nbsp;
+										</td>
+									</tr>	
+									
+									<span jwcid="@If" condition="ognl:tenderCumAuction">
+									
+									<tr> 
+										<td height="25" class="pageheader"><table width="200" height="25" border="0" cellpadding="0" cellspacing="0">
+											<tr> 
+											  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+											  <td align="center" background="images/midbg.png" class="textbold1">Auction Properties</td>
+											  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+											</tr></table>
+										</td>
+									 </tr>
+									 <tr>
+									<td height="20">
+										<table width="100%" border="0" cellspacing="1" cellpadding="0" class="tablebg">
+												<tr> 
+												<td width="30%" class="td_caption"><b>Auction Type</b></td>
+												<td width="70%" class="td_field"><span jwcid="@Insert" value="ognl:auctionType"/></td>
+												</tr>
+												<tr> 
+												<td class="td_caption"><b>Elapse Time Interval In Mins</b></td>
+												<td class="td_field" ><span jwcid="@Insert" value="ognl:elapseTimeInterval"/></td>
+												</tr>	
+												<tr> 
+												<td width="30%" class="td_caption"><b>Bid Auto Extn In Mins</b></td>
+												<td width="70%" class="td_field"><span jwcid="@Insert" value="ognl:bidAutoExtn"/></td>
+												</tr>
+												<tr> 
+												<td class="td_caption"><b>Max Seal Percentage</b></td>
+												<td class="td_field" ><span jwcid="@Insert" value="ognl:maxSealPercentage"/></td>
+												</tr>																								
+										</table>
+										</td>
+									</tr>
+									<tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>
+									
+									</span>	 -->	
+									<tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>	
+									
+									 
+									 
+											
+																
+									 <tr> 
+										<td height="25" class="pageheader"><table width="200" height="25" border="0" cellpadding="0" cellspacing="0">
+											<tr> 
+											  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+											  <td align="center" background="images/midbg.png" class="textbold1">Tender Inviting Authority</td>
+											  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+											</tr></table>
+										</td>
+									 </tr>
+									 <tr>
+									<td height="20">
+										<table width="100%" border="0" cellspacing="1" cellpadding="0" class="tablebg">
+												<tr> 
+												<td width="30%" class="td_caption"><b>Name</b></td>
+												<td width="70%" class="td_field">ESTATE MANAGER</td>
+												</tr>
+												<tr> 
+												<td class="td_caption"><b>Address</b></td>
+												<td class="td_field" >DRDO RESIDENTIAL AREA AT BHARATHIYAR NAGAR AVADI CHENNAI</td>
+												</tr>																									
+										</table>
+										</td>
+									</tr>
+									<tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>
+									
+											<!-- 	<tr>
+													<td colspan="2" class="list_header">Tender Creator Details</td>
+												</tr> -->
+											<!-- 	<tr> 
+										<td height="25" class="pageheader"><table width="200" height="25" border="0" cellpadding="0" cellspacing="0">
+											<tr> 
+											  <td width="10"align="center"><img src="images/leftcurve.png" width="10" height="25"></td>
+											  <td align="center" background="images/midbg.png" class="textbold1">Tender Creator Details</td>
+											  <td width="10"><img src="images/rightcurve.png" width="10" height="25"></td>
+											</tr></table>
+										</td>
+									 </tr> -->
+												<!-- <tr >
+													<td height="20">
+														<table width="100%" border="0" cellspacing="1" cellpadding="0" class="tablebg">
+															
+															<tr>
+																<td width="30%" class="td_caption"><b>Created By</b></td>
+																<td width="70%" class="td_field"><span jwcid="@Insert" value="ognl:tenderDetailsData.tenderWorkItemsList.firstName" /> </td>
+															</tr>
+															<tr>	
+																<td width="30%" class="td_caption"><b>Designation</b></td>
+																<td width="70%" class="td_field"><span jwcid="@Insert" value="ognl:tenderDetailsData.tenderWorkItemsList.designation" /></td>
+															</tr>
+															<tr>
+																<td width="30%" class="td_caption"><b>Created Date</b></td>
+																<td width="70%" class="td_field"><span jwcid="@Insert" value="ognl:tenderDetailsData.tenderWorkItemsList.createdDate" /></td> 
+															</tr>
+															
+														</table>
+												
+										</td>
+									</tr>	
+									<tr>
+										<td class="td_space">&nbsp;</td>
+									</tr>	 -->
+								<tr>
+										<td>
+											<div class="black" align="right">
+												<a id="DirectLink_11" title="Back" class="customButton_link" value="Back" href="/eprocure/app?component=%24DirectLink_11&amp;page=FrontEndTenderDetails&amp;service=direct&amp;session=T">Back</a>
+											</div>
+										</td>
+									</tr> 
+									<tr>
+										<td>&nbsp;</td>
+									</tr>																						
+								</table>
+							</tbody>
+						</form>	
+					</table>
+				</td>
+			</tr>	
+		</table>
+	<!-- Page Content -->
+
+							<!-- Page content ends here -->	
+							</td>				
+						</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" height="40">
+					<table width="100%" cellspacing="0" cellpadding="0">
+	 <tr style="background-color:#E8E8E8;"> 
+	 <td height="25" class="text2" align="center"><b>Visitor No:32761896</b></td>
+		
+	  </tr>
+	 <tr style="background-color:#E8E8E8;"> 
+	
+		<td height="25" class="text2" align="center">Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India		  
+		 </td>
+	  </tr>
+	  <tr valign="top" class="secondaryBg"> 
+		<td>
+			<table width="100%" height="22" border="0" cellpadding="1" cellspacing="1">
+
+				
+				<tr class="footer">
+					<td width="40%" valign="top" align="left">Designed, Developed and Hosted by<br/>  <a href="http://www.nic.in" target="_blank" rel="noopener noreferrer" class="footerlink">National Informatics Centre</a></td>
+					<td width="40%" align="left">
+						 Version : 1.09.23 16-Oct-2025<br />
+						(c) 2017 Tenders NIC, All rights reserved.<br/>Site best viewed with a screen resolution 1920 x 1080.</td>					
+					<td width="20%" valign="top" align="right"><a id="PageLink_13" class="footerlink" href="/eprocure/app?page=Disclaimer&amp;service=page">Portal policies</a></td>
+				</tr>
+			</table>
+		</td>
+	  </tr>
+</table>
+				</td>
+			</tr>
+			<tr>
+			    <td>
+			        <form method="post" action="/eprocure/app" id="WebBorder_0">
+<div style="display:none;" id="WebBorder_0hidden"><input type="hidden" name="formids" value="domainUrl" />
+<input type="hidden" name="seedids" value="ZH4sIAAAAAAAAAGVS207rMBCshM6f+NEPcZKm9JGqgCoBQlBxHiuTbMBq4rVsQ1S+6fza+QfWcS8uvCQznvXszib//k/+fE0mF/bCcAf2U9XAMm7kW3jV2BvUoP2ItZdKgyXswDmFOiBDj7/wukDbkCT4SpOLZyLL+fM7dB3JV3rHKr7AZhdr12gWUkenTumtIHXVMlFW/AYtKzJim4zlJb/uHDA6jqabsTDCnM34O/ZwR/fJ5pHmDXBTpWQW+z2gj6mOwmUU7qD196A/iN0CzaPqH3Y0U6rQUCV/Ak1JxzQlXyoLtd/fWipnOrlbjwVLoG11jo49bkE/Q20hrBHbljIDxfD2o6fVurV87eBFwUDb+60+4RBMlAc7wrzgSrdoe9kxMeWDlcZAE6CR9RZ86hZP9g77xc2LBJcJnia4SvAswZcJnp+wyLKQM3Smrj7mx3oMQN3TwopNeYP1EgeNsiFyVOZETuukb33SRJYScV4YZhrQblce+kPTwyiHc3cQ3PkyRJ6npEhJNX7RY5s0bj5LSbIUUaR+RXFuQZOPv90Nog8//zcU3pVBewMAAA==" />
+<input type="hidden" name="component" value="$WebBorder.WebBorder" />
+<input type="hidden" name="page" value="FrontEndTenderDetails" />
+<input type="hidden" name="service" value="direct" />
+<input type="hidden" name="session" value="T" />
+<input type="hidden" name="submitmode" value="" />
+<input type="hidden" name="submitname" value="" />
+<input type="hidden" name="domainUrl" id="domainUrl" value="Shttps://eprocure.gov.in/eprocure/app" />
+</div>
+				       
+				   </form>
+			    </td>
+			</tr>
+		</table>
+	</div>
+<script type="text/javascript"><!--
+tapestry.addOnLoad(function(e) {
+dojo.require("tapestry.form");tapestry.form.registerForm("DisplayTenderDetails");
+
+tapestry.form.registerForm("WebBorder_0");});
+// --></script></body>
+</html>

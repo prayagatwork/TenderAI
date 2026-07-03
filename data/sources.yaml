@@ -1,0 +1,22 @@
+sources:
+  - name: cppp
+    type: html
+    adapter: cppp
+    url: https://eprocure.gov.in/eprocure/app
+    frequency: daily
+    enabled: true
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: true
+
+  - name: gem
+    type: html
+    adapter: gem
+    url: https://bidplus.gem.gov.in/all-bids
+    frequency: daily
+    enabled: false
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: true
