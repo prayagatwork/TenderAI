@@ -1,0 +1,36 @@
+{
+  "partner_reference": "classic-tender-demo-001",
+  "buyer_account_id": "classic-tender-enterprise-demo",
+  "integration_surface": "tender_detail",
+  "tender": {
+    "source_portal": "Classic Tender",
+    "tender_id": "CT-2026-001",
+    "reference_number": "CT/SECURITY/2026/001",
+    "title": "Security manpower services for public campus",
+    "buyer_organisation": "Demo Public Buyer",
+    "buyer_department": "Administration",
+    "product_category": "Security Manpower",
+    "work_description": "Deployment of trained security manpower with EPFO and ESIC compliance.",
+    "tender_value_inr": "50000000",
+    "emd_amount_inr": "100000",
+    "submission_deadline": "31-Dec-2099",
+    "required_documents": "GST | PAN | EPFO | ESIC | Labour License | Experience Certificate | Turnover Certificate | EMD"
+  },
+  "company": {
+    "name": "Demo Security Services",
+    "industry": "Security",
+    "annual_turnover_inr": "12000000",
+    "years_experience": 2,
+    "capabilities": "security manpower, guard deployment, campus monitoring",
+    "documents": [
+      {
+        "document_type": "GST Registration",
+        "file_name": "gst.pdf"
+      },
+      {
+        "document_type": "PAN Card",
+        "file_name": "pan.pdf"
+      }
+    ]
+  }
+}

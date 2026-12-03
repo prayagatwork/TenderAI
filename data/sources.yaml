@@ -1,22 +1,112 @@
 sources:
-  - name: cppp
+  - name: CPPP eProcure
     type: html
     adapter: cppp
+    acquisition_mode: public_html
+    access_policy: public_only_fail_closed
+    document_strategy: detail_page_links
     url: https://eprocure.gov.in/eprocure/app
     frequency: daily
     enabled: true
+    operator_action: Public listing is enabled. If CAPTCHA, stale session, or block page appears, stop automation and use portal search/operator import.
+    notes: Central Public Procurement Portal listing and detail pages are the first production adapter.
     policy:
       captcha_bypass: false
       preserve_source_links: true
       archive_raw_html: true
 
-  - name: gem
+  - name: GeM BidPlus
     type: html
-    adapter: gem
+    adapter: generic_table
+    acquisition_mode: operator_import
+    access_policy: official_alert_or_partner_feed
+    document_strategy: operator_uploaded_documents
     url: https://bidplus.gem.gov.in/all-bids
     frequency: daily
-    enabled: false
+    enabled: true
+    operator_action: Use official GeM alerts/export, manual upload, or an approved data partner until a public unauthenticated endpoint is validated.
+    notes: Do not automate CAPTCHA, login, or session-controlled bid pages.
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: false
+
+  - name: IREPS Public Tenders
+    type: html
+    adapter: generic_table
+    acquisition_mode: operator_import
+    access_policy: official_alert_or_partner_feed
+    document_strategy: operator_uploaded_documents
+    url: https://www.ireps.gov.in
+    frequency: daily
+    enabled: true
+    operator_action: Ingest via official alerts, human-reviewed CSV, or approved IREPS feed. Do not bypass login/session controls.
+    notes: Dedicated public adapter can be added after validating unauthenticated listing endpoints.
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: false
+
+  - name: MSTC eCommerce
+    type: html
+    adapter: generic_table
+    acquisition_mode: operator_import
+    access_policy: official_alert_or_partner_feed
+    document_strategy: operator_uploaded_documents
+    url: https://www.mstcecommerce.com
+    frequency: daily
+    enabled: true
+    operator_action: Route through official notices, operator feed, or commercial feed until public tender listing access is confirmed.
+    notes: Auction and tender flows often require portal-specific access; keep direct automation disabled.
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: false
+
+  - name: nProcure
+    type: html
+    adapter: generic_table
+    acquisition_mode: public_html
+    access_policy: public_only_fail_closed
+    document_strategy: detail_page_links
+    url: https://www.nprocure.com
+    frequency: daily
+    enabled: true
+    operator_action: Enable only after adapter dry run confirms public listing rows without challenge pages.
+    notes: Candidate for a dedicated state/portal adapter.
     policy:
       captcha_bypass: false
       preserve_source_links: true
       archive_raw_html: true
+
+  - name: MahaTenders
+    type: html
+    adapter: nic_eprocure
+    acquisition_mode: public_html
+    access_policy: public_only_fail_closed
+    document_strategy: detail_page_links
+    url: https://mahatenders.gov.in/nicgep/app
+    frequency: daily
+    enabled: true
+    operator_action: Public Maharashtra NIC eProcure listing is enabled. If rows stop parsing, check DOM changes or use operator import from official search/export.
+    notes: State NIC eProcure portal using the same active tender/corrigendum table pattern as CPPP.
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: true
+
+  - name: Operator Tender Feed
+    type: import
+    adapter: manual_import
+    acquisition_mode: operator_import
+    access_policy: operator_verified_source_links
+    document_strategy: operator_uploaded_documents
+    url: https://eprocure.gov.in/eprocure/app
+    frequency: manual
+    enabled: true
+    operator_action: Paste JSON/CSV-normalized tenders from official alerts, emails, newspapers, or verified portal exports.
+    notes: This is the fallback feed that keeps coverage honest when a portal blocks public automation.
+    policy:
+      captcha_bypass: false
+      preserve_source_links: true
+      archive_raw_html: false

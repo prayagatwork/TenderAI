@@ -1,0 +1,56 @@
+{
+  "name": "@tenderai/readiness-widget",
+  "version": "1.0.0-rc.1",
+  "description": "Embeddable, source-cited tender bid-readiness widget for partner platforms.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "main": "./dist/react/index.js",
+  "module": "./dist/react/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/react/index.js"
+    },
+    "./element": {
+      "types": "./dist/types/register.d.ts",
+      "import": "./dist/element/tender-ai-widget.js"
+    }
+  },
+  "sideEffects": [
+    "./dist/element/*.js"
+  ],
+  "scripts": {
+    "dev": "vite --config vite.config.ts",
+    "build": "npm run build:react && npm run build:element && npm run build:types",
+    "build:react": "vite build --config vite.react.config.ts",
+    "build:element": "vite build --config vite.element.config.ts",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build:demo": "vite build --config vite.demo.config.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-dom": ">=18.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.0.10",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.4"
+  }
+}

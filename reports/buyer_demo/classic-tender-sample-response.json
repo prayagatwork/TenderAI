@@ -1,0 +1,20 @@
+{
+  "partner_reference": "classic-tender-demo-001",
+  "model_version": "hybrid-v1-bid-readiness",
+  "score": 28,
+  "eligibility_status": "high_risk",
+  "analysis_mode": "rules_only",
+  "critical_blockers": 1,
+  "widget_payload": {
+    "component": "classic_tender_ai_readiness_widget",
+    "score": 28,
+    "status": "high_risk",
+    "primary_cta": "Get assisted bid pack",
+    "secondary_cta": "View document gaps"
+  },
+  "monetization_signal_details": {
+    "upsell_type": "Assisted Bid Pack",
+    "suggested_price_band": "INR 7,500-25,000 per tender",
+    "bid_support_revenue_opportunity": "high"
+  }
+}

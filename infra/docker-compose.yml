@@ -4,7 +4,7 @@ services:
     environment:
       POSTGRES_DB: tenderai
       POSTGRES_USER: tenderai
-      POSTGRES_PASSWORD: tenderai_dev_password
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tenderai_dev_password}
     ports:
       - "5432:5432"
     volumes:
@@ -15,24 +15,72 @@ services:
       timeout: 5s
       retries: 5
 
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - tenderai-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  clamav:
+    image: clamav/clamav:stable
+    volumes:
+      - tenderai-clamav:/var/lib/clamav
+
   api:
     build:
       context: ../apps/api
     environment:
-      DATABASE_URL: postgresql+psycopg://tenderai:tenderai_dev_password@postgres:5432/tenderai
+      ENVIRONMENT: development
+      DATABASE_URL: postgresql+psycopg://tenderai:${POSTGRES_PASSWORD:-tenderai_dev_password}@postgres:5432/tenderai
       CORS_ORIGINS: http://localhost:5173,http://localhost:8080
+      CORS_ALLOW_CREDENTIALS: "false"
+      ALLOWED_HOSTS: localhost,127.0.0.1,0.0.0.0,api
+      ENABLE_API_DOCS: "true"
       SEED_CSV_PATH: ../../dryrun0/cppp_enriched_latest_tenders.csv
+      UPLOAD_DIR: /app/storage/uploads
+      REDIS_URL: redis://redis:6379/0
+      MALWARE_SCANNER: clamav
+      CLAMAV_HOST: clamav
+      CLAMAV_PORT: "3310"
+      STORAGE_ENCRYPTION_KEY_B64: ${STORAGE_ENCRYPTION_KEY_B64:-MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=}
+      STORAGE_ENCRYPTION_KEY_ID: local-development-v1
+      WEBHOOK_SECRET_KEY_B64: ${WEBHOOK_SECRET_KEY_B64:-ZmVkY2JhOTg3NjU0MzIxMGZlZGNiYTk4NzY1NDMyMTA=}
     ports:
       - "8000:8000"
     depends_on:
       postgres:
         condition: service_healthy
+      redis:
+        condition: service_healthy
+      clamav:
+        condition: service_started
     volumes:
       - ../dryrun0:/dryrun0:ro
+      - tenderai-storage:/app/storage
+
+  worker:
+    build:
+      context: ../apps/api
+    entrypoint: ["python", "scripts/worker.py", "--interval-seconds", "15", "--batch-size", "100"]
+    environment:
+      ENVIRONMENT: development
+      DATABASE_URL: postgresql+psycopg://tenderai:${POSTGRES_PASSWORD:-tenderai_dev_password}@postgres:5432/tenderai
+      WEBHOOK_SECRET_KEY_B64: ${WEBHOOK_SECRET_KEY_B64:-ZmVkY2JhOTg3NjU0MzIxMGZlZGNiYTk4NzY1NDMyMTA=}
+      WEBHOOK_ALLOWED_HOSTS: ${WEBHOOK_ALLOWED_HOSTS:-}
+    depends_on:
+      postgres:
+        condition: service_healthy
 
   web:
     build:
       context: ../apps/web
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8000}
     ports:
       - "8080:80"
     depends_on:
@@ -40,3 +88,6 @@ services:
 
 volumes:
   tenderai-postgres:
+  tenderai-redis:
+  tenderai-clamav:
+  tenderai-storage:
